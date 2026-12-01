@@ -1,0 +1,15 @@
+@article{https://doi.org/10.1002/advs.77380,
+author = {Luo, Ye and Wang, Luyang and Yu, Zhiling and Chen, Xiaowen and Wang, Xiaoyu and Jia, Ya-Hui and Denneulin, Thibaud and Han, Yu and Dunin-Borkowski, Rafal E. and Zheng, Fengshan and Liu, Qi},
+title = {Deep-Learning-Based Denoising for Improved Phase Precision in Electron Holography of Electromagnetic Fields in Nanoscale Materials},
+journal = {Advanced Science},
+volume = {13},
+number = {64},
+pages = {e77380},
+keywords = {deep neural network, denoising, low dose conditions, weak phase signals},
+doi = {https://doi.org/10.1002/advs.77380},
+url = {https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.77380},
+eprint = {https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.77380},
+abstract = {ABSTRACT Electron holography is a powerful tool for the quantitative mapping of electric and magnetic fields at the nanoscale, with direct applications in semiconductor devices, magnetic nanostructures, and functional nanomaterials. However, its sensitivity is fundamentally limited by shot noise. At low dose conditions, shot noise overwhelms subtle fringe shifts that carry weak signals. Recent advances in deep learning have shown remarkable success in image denoising. Here we present HoloDenoiser, an unsupervised deep neural network that exploits the localization of phase information at sideband peaks in Fourier space as an explicit physics-guided prior. The network achieves 3–4 fold improvement in phase precision across both Linear and Counting detector modes, outperforming conventional denoisers and state-of-the-art deep learning baselines. We demonstrate the method experimentally on zero-phase vacuum holograms and on built-in potential mapping across a GaAs p–n junction. Using simulated holograms of a magnetic nano-disk, we further recover weak magnetic phase signals with a ∼25-fold reduction in the required electron dose. We anticipate that this work will provide a useful tool for the broader nanoscience community working on quantitative phase imaging at the nanoscale.},
+year = {2026}
+}
+
