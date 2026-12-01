@@ -4,7 +4,7 @@ collection: journals
 permalink: /publication/HoloDenoiser
 date: 2026-8-16
 year: "2026"
-venue: "Advanced Science,"
+venue: "Advanced Science, 13(64),"
 city: 
 state: ""
 thumbnail: "HoloDenoiser.png"
