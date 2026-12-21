@@ -14,7 +14,7 @@ bibtex: RGB-D.txt
 uri: RGB-D.pdf
 arxiv: 
 project: 
-source: 
+source: https://github.com/cschenhuajun/modality-drop-codec
 poster: 
 data:
 ---
