@@ -12,9 +12,9 @@ teaser :
 authors: "Qi Liu, Xiaohan Zhang, Yukui Qiu, Zhenyu Sun"
 bibtex: Aerial-NeRF.txt
 uri: Aerial-NeRF.pdf
-arxiv: 
+arxiv: https://arxiv.org/abs/2405.06214
 project: 
-source: 
+source: https://github.com/drliuqi/Aerial-NeRF
 poster: 
 data:
 ---
