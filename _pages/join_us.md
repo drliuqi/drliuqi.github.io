@@ -12,13 +12,12 @@ redirect_from:
 🔥 Perennial Openings
 ----------
 <br />
-　　I am looking for postdocs (300~600K annual salaries, or more), research assistants (6K~8K per month), Ph.D students, master students, and visiting students in multimodal perception, reconstruction, and generation. If you are interested in these positions, please drop me an email.
+　　I am looking for postdocs (300~600K annual salaries, or more), Ph.D students, master students, and visiting students in multimodal perception, reconstruction, and generation. If you are interested in these positions, please drop me an email.
 
 * <span style='color:red'>招收2027年9月入学名额：1个博士。（智能体相关方向优先考虑）</span>
 
 Requirements:
 * Postdoc（博士后）: Ph.D degree in EE or CS; will perform research on natural language processing, music generation/editing, human-object interaction, affective computing, 3D vision, or related video/image/speech signal processing.
-* Research Assistant（科研助理）: should possess at least bachelor's degree (no requirement in discipline). Programming experience is preferred.
 * 博士/硕士招生：对我们的研究方向感兴趣，有论文发表经历者优先。   
 * 具体领域包括（不限于）：  
   1）空间场景重建与理解：3D场景重建/渲染/编辑、自动蒙皮、人物交互、空间智能感知；  
