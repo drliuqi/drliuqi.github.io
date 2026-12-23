@@ -16,10 +16,8 @@ Collaborators
 
 Postdocs & RAs
 --------
-* WANG Bowen 王柏文 (博士后，2025.1-)【<span style='color:red'>国资博士后C档基金</span>】
 * SHENG Xiaoqi 盛校棋 (博士后，2025.1-)【<span style='color:red'>国自然青年C类基金</span>】
 * DING Bowen 丁博文 (企业联培博士后，广州地铁集团，2026.7-)
-* CHEN Xianshan 陈献珊 (科研助理，2026.5-)
 
 Doctoral Students
 --------
@@ -63,6 +61,7 @@ Graduate Students
 
 Alumni (whereabout)
 --------  
+* WANG Bowen 王柏文 (博士后，2025.1-2027.1)，中国水发兴业能源集团（珠海）【<span style='color:red'>国资博士后C档基金</span>】
 * WANG Yuxiao 王煜骁 (博士，2022.9-2026.6)，睿魔寻影，【<span style='color:red'>校长奖学金（2022），国家奖学金（2024），未来技术太湖创新奖（2024）</span>】
 * GUO Jingfeng 郭靖丰 (硕士，2023.9-2026.6)，腾讯IEG.
 * XUE Weiying 薛炜樱 (硕士，2023.9-2026.6)，影石Insta360研究院中心.
