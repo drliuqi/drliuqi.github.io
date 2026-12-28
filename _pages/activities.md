@@ -93,7 +93,7 @@ Academia Services
 * 澳门特区科学技术发展基金评审专家
   
 2) 国际会议区域主席（Area Chair - AC）
-* ACL 2026
+* ACL 2026, ACM MM 2027
 * ICASSP 2026, ICASSP 2027
 * IJCNN 2025, IJCNN 2026, IJCNN 2027
  
