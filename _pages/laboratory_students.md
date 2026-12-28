@@ -60,7 +60,7 @@ Graduate Students
 
 Alumni (whereabout)
 --------  
-* SHENG Xiaoqi 盛校棋 (博士后，2025.1-2027.1)，华南理工大学未来技术学院，研究副教授【<span style='color:red'>国自然青年C类基金</span>】
+* SHENG Xiaoqi 盛校棋 (博士后，2025.1-2027.1)，华南理工大学未来技术学院，研究副教授【<span style='color:red'>国自然青年C类基金，广东省面上项目，博士后基金</span>】
 * WANG Bowen 王柏文 (博士后，2025.1-2027.1)，中国水发兴业能源集团（珠海）【<span style='color:red'>国家资助博士后研究人员计划C档资助</span>】
 * WANG Yuxiao 王煜骁 (博士，2022.9-2026.6)，睿魔寻影，【<span style='color:red'>校长奖学金（2022），国家奖学金（2024），未来技术太湖创新奖（2024）</span>】
 * GUO Jingfeng 郭靖丰 (硕士，2023.9-2026.6)，腾讯IEG.
