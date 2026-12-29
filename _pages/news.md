@@ -5,7 +5,7 @@ permalink: /news/
 author_profile: true
 ---
 
-* 2026.12.29：MPRG-Lab正式发布“心映”AI心理访谈实训平台，欢迎洽谈合作，详情请见微信公众号“多模态感知重建与生成实验室”.
+* 2026.12.29：MPRG-Lab正式发布“心映”AI心理访谈实训平台，欢迎洽谈合作，详情请见微信公众号“多模态感知重建与生成实验室”.&nbsp;🎉🎉🎉
 * 2026.12.17：Prof. Liu serves as the Aera Chair（AC） for the 35th ACM International Conference on Multimedia (ACM MM 2027).
 * 2026.11.27: 课题组刘琦教授受邀讲座：“多模态具身导航：从空间感知到智能体决策”，广东省外语艺术职业学院，广州.
 * 2026.11.25: 课题组刘琦教授受邀讲座：“人工智能时代银行数据安全：风险挑战与治理应对” ，中共广东省委党校（广东行政学院），广州.
