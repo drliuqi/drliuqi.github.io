@@ -31,6 +31,7 @@ Doctoral Students
 * LUO Ye 罗烨 (2024.9-):
 * WANG Shoukui 王首逵 (2026.9-): (在职博士，企业联合培养)
 * LI Zongxuan 李宗轩 (2026.9-):
+* ZHANG Yuliang 张宇梁 (2027.9-)
    
 
 
@@ -57,6 +58,7 @@ Graduate Students
 * WANG Kexin 王可欣 (2027.9-)
 * LONG Yujin 龙钰锦 (2027.9-)
 * LIN Zihao 林子淏 (2027.9-)
+
 
 Alumni (whereabout)
 --------  
